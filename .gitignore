@@ -1,0 +1,26 @@
+# ── 敏感/受限数据：禁止上传 ──
+# Reddit 原始数据含用户名（隐私 + IRB未批）
+raw data/hospice_data.json
+# NHHCS/ICPSR 数据：ICPSR Terms of Use 禁止 redistribute
+raw data/NHHCS_patient_data/
+# 含原文/用户名的中间与结果文件
+hospice_data.json
+dilemma_posts.json
+dilemma_classified.json
+dilemma_classified.jsonl
+bottomup_coded.json
+structured_profiles.json
+nhhcs_hospice_profiles.json
+cheon_mapping_pilot.json
+schofield_mapping_pilot.json
+
+# 密钥
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 允许上传的：所有 .py 脚本、.md 文档、聚合统计（需人工确认不含原文后再放开）
